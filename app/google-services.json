@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "718080076925",
+    "project_id": "namma-shaale-inventory-cc27a",
+    "storage_bucket": "namma-shaale-inventory-cc27a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:718080076925:android:f1270269e6276a28585514",
+        "android_client_info": {
+          "package_name": "com.nammashaale.inventory"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAD9LqKr4qrGOEZB3A0x1qG8tyhE6RVik"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
